@@ -114,7 +114,7 @@ h1, h2 {
     margin-bottom: 0;
 }
 
-.skills-grid {
+.skill-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 32px 28px;
