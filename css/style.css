@@ -120,7 +120,7 @@ h1, h2 {
     gap: 32px 28px;
     text-align: left;
     border: 1px solid rgba(255, 255, 255, 0.12);
-    
+
 }
 
 .skill-item {
@@ -287,6 +287,16 @@ h1, h2 {
     color: #94a3b8;
     border-top: 1px solid rgba(255, 255, 255, 0.06);
     margin-top: 30px;
+}
+
+.footer a {
+    text-decoration: none;
+    color: #94A3B8;
+    transition: color 0.25s ease;
+}
+
+footer a:hover {
+    color: #FFFFFF;
 }
 
 @media (max-width: 768px) {
