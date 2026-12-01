@@ -115,10 +115,17 @@ h1, h2 {
 }
 
 .skill-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    margin: 0 auto;
+    padding: 50px;
+    display: flex;
+    flex-direction: row;
     gap: 32px 28px;
     text-align: left;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background-color:rgba(13, 20, 36, 0.75);
+    border-radius: 14px;
+    width: 950px;
+    height: 350px;
 }
 
 .skill-item {
@@ -140,9 +147,43 @@ h1, h2 {
 .skill-item p {
     color: #94a3b8;
     font-size: 14px;
-    line-height: 1.6px;
+    line-break: auto;
 }
 
+.cur-grid {
+    margin: 0 auto;
+    padding: 50px;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    text-align: left;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background-color:rgba(13, 20, 36, 0.75);
+    border-radius: 14px;
+    width: 950px;
+    height: 350px;
+}
+
+.cur-item {
+    padding:  8px 4px;
+    transition: transform 0.25s ease;
+}
+
+.cur-item:hover {
+    transform: translateY(-4px);
+}
+
+.cur-item img {
+    width: 52px;
+    height: 52px;
+    margin-bottom: 14px;
+    border-radius: 12px;
+}
+
+.cur-item p {
+    color: #94a3b8;
+    font-size: 14px;
+}
 .cert-grid {
     display: flex;
     flex-wrap: wrap;
