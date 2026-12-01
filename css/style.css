@@ -211,10 +211,11 @@ main h2 {
 }
 
 .portfolio-showcase {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     justify-content: center;
     width: 500px;
+    margin: 0;
     padding: 14px;
     background-color: rgba(13, 20, 36, 0.75);
     backdrop-filter: blur(8px);
